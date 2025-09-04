@@ -1,0 +1,1 @@
+def struct_index_display(elems):
