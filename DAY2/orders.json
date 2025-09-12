@@ -1,0 +1,12 @@
+[
+    {
+        "product":"Smartphone",
+        "quantity":7,
+        "total_price":4911.92
+    },
+    {
+        "product":"Headphones",
+        "quantity":4,
+        "total_price":753.37
+    }
+]

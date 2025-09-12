@@ -1,0 +1,11 @@
+pandas
+requests
+beautifulsoup4
+pymongo
+requests
+fastapi
+pyarrow
+fastparquet
+ipywidgets
+Matplotlib
+seaborn
